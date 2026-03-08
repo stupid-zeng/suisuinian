@@ -1,0 +1,8 @@
+{
+    "api_key": "4ec451414f494fbeaf9c109783b42401.0ClNeTox0ShtB1I2",
+    "model": "glm-4",
+    "data_dir": "data",
+    "default_category": "个人ai",
+    "max_inspirations": 1000,
+    "auto_save": true
+}

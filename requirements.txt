@@ -1,0 +1,8 @@
+# 核心依赖
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.5.0
+requests>=2.31.0
+
+# Streamlit (如果需要保留Web界面)
+streamlit>=1.28.0

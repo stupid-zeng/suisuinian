@@ -1,0 +1,39 @@
+# Streamlit 项目忽略文件
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# 环境
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# 数据
+data/
+!data/inspirations.json
+
+# 备份
+backup_before_cleanup/
+
+# 本地技能
+.agents/
+.claude/
+.continue/
+skills-lock.json
+
+# Flutter (Streamlit 项目中不需要)
+suisuinian_app/
